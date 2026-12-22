@@ -22,7 +22,7 @@ return [
 
     'allowed_origins' => [env('FRONTEND_URL','https://mealz-frontend.onrender.com')],
 
-    'allowed_origins_patterns' => [],
+    'allowed_origins_patterns' => ['#^http://(localhost|127\.0\.0\.1)(:\d+)?$#'],
 
     'allowed_headers' => ['*'],
 
